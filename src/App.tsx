@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import './App.css'
 
 type LabStatus = 'Processing' | 'Delayed' | 'Verified Ready'
@@ -260,6 +261,7 @@ function App() {
         </div>
       </main>
       {toast && <div className="toast"><span><Icon name="check" size={15} /></span>{toast}</div>}
+      <Analytics />
     </div>
   )
 }
